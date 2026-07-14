@@ -1,31 +1,33 @@
 $font-size: 2rem; // 32rem
-$font-family: "League Spartan", sans-serif;
+$font-main: "League Spartan", sans-serif;
 $navy-850-mainbg: hsl(222, 26%, 31%);
-- Navy 900 (toggle background, keypad background): hsl(223, 31%, 20%)
-- Navy 950 (screen background): hsl(224, 36%, 15%)
+$navy-900-togglekeypadbg: hsl(223, 31%, 20%);
+$navy-950-screenbg: hsl(224, 36%, 15%);
 
-#### Keys
+$navy-700-keybg: hsl(225, 21%, 49%);
+$navy-800-keyshadow: hsl(224, 28%, 35%);
 
-- Navy 700 (key background): hsl(225, 21%, 49%)
-- Navy 800 (key shadow): hsl(224, 28%, 35%)
+$red-600-keybgtoggle: hsl(6, 63%, 50%);
+$red-800-key-shadow: hsl(6, 70%, 34%);
 
-- Red 600 (key background, toggle): hsl(6, 63%, 50%)
-- Red 800 (key shadow): hsl(6, 70%, 34%)
+$gray-200-keybg: hsl(0, 0%, 90%);
+$gray-orange-400-keyshadow: hsl(28, 16%, 65%);
 
-- Gray 200 (key background): hsl(0, 0%, 90%)
-- Gray orange 400 (key shadow): hsl(28, 16%, 65%)
 
-#### Text
-
-- Navy 750: hsl(221, 14%, 31%)
-- White: hsl(0, 100%, 100%)
+$navy-750: hsl(221, 14%, 31%);
+$white: hsl(0, 100%, 100%);
 
 body {
     font-size: $font-size;
     background-color: $navy-850-mainbg;
+    font-family: $font-main;
 }
 
-
+.container {
+    border: 3px dashed red;
+    width: 100%;
+    max-width: 30rem;
+}
 /* Chrome, Safari, Edge, Opera */
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
@@ -96,3 +98,20 @@ margin: 0;
 
 /* slider css */
 
+.input-cal {
+    height: 4rem;
+    width: 90%;
+    background-color: $navy-950-screenbg;
+    color: $white;
+    border-radius: 5px;
+    border: none;
+    font-size: 3rem;
+    padding: 1rem;
+}
+
+.btns {
+    width: 7rem;
+    height: 5rem;
+    background-color: $white;
+    color: $navy-900-togglekeypadbg;
+}
