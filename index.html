@@ -1,69 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/style.css">
-  <title>Frontend Mentor | Calculator app</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Frontend Mentor | Calculator app</title>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="top-section">
+        <div class="slidersection">
+          <p class="calc-text">calc</p>
 
- 
-</head>
-<body>
-<main class="container">
-<section class="top-section">
+          <div class="one">
+            <div class="sliderlabel">
+              <label for="numbers">theme</label>
 
-  <div class="slidersection">
-<p class="calc-text">calc</p>
+              <div>
+                <div class="rowNo">
+                  <p>1</p>
+                  <p>2</p>
+                  <p>3</p>
+                </div>
+                <div class="slidecontainer">
+                  <input
+                    name="numbers"
+                    type="range"
+                    min="1"
+                    max="3"
+                    value="3"
+                    class="slider"
+                    id="myRange"
+                  />
+                </div>
+              </div>
+            </div>
 
-<div>
-  <div class="rowNo"><p>1</p><p>2</p><p>3</p></div>
-  <div>
-    <div class="slidecontainer">
-  
-      <input type="range" min="1" max="3" value="3" class="slider" id="myRange">
-  </div>
-</div>
- <!-- <p>Value: <span id="demo"></span></p> --> 
-</div>
-</div>
+            <!-- <p>Value: <span id="demo"></span></p> -->
+          </div>
+        </div>
+      </section>
 
-</section>
-
-<input type="number" pattern="[0-9]+" id="inputArea" class="input-cal">
-<section class="calc-pads">
-  <div>
-    <button class="btns">7</button>
-    <button class="btns">8</button>
-    <button class="btns">9</button>
-    <button class="btns delete">DEL</button>
-  </div>
-  <div>
-    <button class="btns">4</button>
-    <button class="btns">5</button>
-    <button class="btns">6</button>
-    <button class="btns">+</button>
-  </div>
-  <div>
-    <button class="btns">1</button>
-    <button class="btns">2</button>
-    <button class="btns">3</button>
-    <button class="btns">-</button>
-  </div>
-  <div>
-    <button class="btns">.</button>
-    <button class="btns">0</button>
-    <button class="btns">/</button>
-    <button class="btns">x</button>
-  </div>
-  <div>
-    <button class="delete">RESET</button>
-    <button class="equal">=</button>
-  </div>
-</section>
-
-
+      <input type="text" pattern="[0-9]+" id="inputArea" class="input-cal" />
+      <section class="calc-pads">
+        <div>
+          <button class="btns" onclick="appendValue('7')">7</button>
+          <button class="btns" onclick="appendValue('8')">8</button>
+          <button class="btns" onclick="appendValue('9')">9</button>
+          <button class="btns delete" onclick="deleteLast()">DEL</button>
+        </div>
+        <div>
+          <button class="btns" onclick="appendValue('4')">4</button>
+          <button class="btns" onclick="appendValue('5')">5</button>
+          <button class="btns" onclick="appendValue('6')">6</button>
+          <button class="btns" onclick="appendOperation('+')">+</button>
+        </div>
+        <div>
+          <button class="btns" onclick="appendValue('1')">1</button>
+          <button class="btns" onclick="appendValue('2')">2</button>
+          <button class="btns" onclick="appendValue('3')">3</button>
+          <button class="btns" onclick="appendOperation('-')">-</button>
+        </div>
+        <div>
+          <button class="btns" onclick="appendValue('.')">.</button>
+          <button class="btns" onclick="appendValue('0')">0</button>
+          <button class="btns" onclick="appendOperation('/')">/</button>
+          <button class="btns" onclick="appendOperation('*')">x</button>
+        </div>
+        <div>
+          <button class="reset delete" onclick="clearResult()">RESET</button>
+          <button class="equal" onclick="calculate()" id="equalBtn">=</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,4 +1,5 @@
 $font-size: 2rem; // 32rem
+$font-small: 0.7rem;
 $font-main: "League Spartan", sans-serif;
 $navy-850-mainbg: hsl(222, 26%, 31%);
 $navy-900-togglekeypadbg: hsl(223, 31%, 20%);
@@ -41,14 +42,26 @@ input::-webkit-inner-spin-button {
   margin: 0;
 }
 
-/* Firefox */
-input[type=number] {
-  -moz-appearance: textfield;
-}
+
+
 /* slider css */
 .slidecontainer {
   width: 60px;
-  
+   border: 3px solid yellow;
+}
+
+.sliderlabel {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  label {
+    color: $white;
+    font-size: $font-small;
+    text-transform: uppercase;
+    margin-right: 1rem;
+    padding-bottom: 0;
+  }
 }
 .top-section {
 border: 3px solid red;
@@ -60,7 +73,7 @@ width: 100%;
 
 }
 .slider {
-  -webkit-appearance: none;
+
   width: 100%;
   height: 17px;
   border-radius: 7px;
@@ -95,13 +108,15 @@ width: 100%;
 .rowNo{
 display: flex;
 flex-direction: row;
-justify-content: space-between;
+justify-content: space-around;
 align-items: center;
-width: 50px;
+width: 60px;
 padding-bottom: 0;
 margin-bottom: 0;
 font-size: 10px;
 color: $white;
+text-align: right;
+border: 3px solid pink;
 }
 .slidersection {
 display: flex;
@@ -110,6 +125,15 @@ justify-content: space-between;
 align-items: center;
 padding: 0;
 margin: 0;
+border: 3px dotted green;
+}
+
+.one {
+  border: 3px dashed black;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: baseline;
 }
 
 /* slider css */
@@ -121,9 +145,10 @@ margin: 0;
     color: $white;
     border-radius: 5px;
     border: none;
-    font-size: 3rem;
+    font-size: 2.5rem;
     outline: none;
     margin-bottom: 1rem;
+    text-align: right;
 }
 
 .btns {
@@ -131,6 +156,7 @@ margin: 0;
     height: 4rem;
     background-color: $white;
     color: $navy-900-togglekeypadbg;
+    border-bottom: 4px solid $gray-orange-400-keyshadow;
     
 }
 button {
@@ -138,12 +164,14 @@ button {
     border-radius: 5px;
 font-size: 2rem;
 font-weight: 600;
+cursor: pointer;
 
 }
 
 .delete {
         background-color: $navy-700-keybg;
         color: $white;
+        border-bottom: 4px solid $navy-800-keyshadow;
     }
 
 .calc-pads {
@@ -161,9 +189,15 @@ font-weight: 600;
   color: $white;
 }
 
-.delete {
+.reset {
   height: 4rem;
+  width: 13rem;
+
 }
 .equal {
   height: 4rem;
+  width: 13.9rem;
+  background-color: $red-600-keybgtoggle;
+  border-bottom: 4px solid $red-800-key-shadow;
+  color: $white;
 }
