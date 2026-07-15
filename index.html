@@ -15,27 +15,32 @@
 </head>
 <body>
 <main class="container">
-<div>
+<section class="top-section">
 
   <div class="slidersection">
+<p class="calc-text">calc</p>
 
-<div class="rowNo"><p>1</p><p>2</p><p>3</p></div>
-<div class="slidecontainer">
-
-  <input type="range" min="1" max="3" value="3" class="slider" id="myRange">
-  <p>Value: <span id="demo"></span></p>
+<div>
+  <div class="rowNo"><p>1</p><p>2</p><p>3</p></div>
+  <div>
+    <div class="slidecontainer">
+  
+      <input type="range" min="1" max="3" value="3" class="slider" id="myRange">
+  </div>
+</div>
+ <!-- <p>Value: <span id="demo"></span></p> --> 
 </div>
 </div>
 
-</div>
-<p>cal</p>
+</section>
+
 <input type="number" pattern="[0-9]+" id="inputArea" class="input-cal">
 <section class="calc-pads">
   <div>
     <button class="btns">7</button>
     <button class="btns">8</button>
     <button class="btns">9</button>
-    <button class="btns">DEL</button>
+    <button class="btns delete">DEL</button>
   </div>
   <div>
     <button class="btns">4</button>
@@ -56,10 +61,9 @@
     <button class="btns">x</button>
   </div>
   <div>
-    <button>RESET</button>
-    <button>=</button>
+    <button class="delete">RESET</button>
+    <button class="equal">=</button>
   </div>
 </section>
 
 
-<
