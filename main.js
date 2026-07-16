@@ -21,14 +21,14 @@ let previousInput = '';
 function appendValue(number) {
   currentInput += number;
   
-  document.getElementById("inputArea").value = `${previousInput} ${currentOperation} ${previousInput}`;
+  document.getElementById("inputArea").value = `${previousInput} ${currentOperation} ${currentInput}`;
   
 }
 
 
 
 function deleteLast() {
-  document.getElementById("inputArea").value = result.value.slice(0, -1);
+  document.getElementById("inputArea").value = document.getElementById("inputArea").value.slice(0, -1);
 }
 
 function appendOperation(operation) {
@@ -39,7 +39,7 @@ function appendOperation(operation) {
   currentOperation = operation;
   previousInput = currentInput;
   currentInput = '';
-  document.getElementById("inputArea").value = `${previousInput} ${currentInput}`
+  document.getElementById("inputArea").value = `${previousInput} ${currentOperation}`;
 }
 
 function calculate() {
