@@ -1,14 +1,20 @@
 
-/*
+
 const slider = document.getElementById("myRange");
-const output = document.getElementById("demo");
-output.innerHTML = slider.value;
+ const myBody = document.querySelector("body");
+slider.addEventListener("change", () => {
+  let value = slider.value;
 
-slider.oninput = function() {
-  output.innerHTML = this.value;
-}
+  if(value == 2) {
+alert("Theme 2 will not load because I didn't add it")
 
-*/
+  } else if(value == 3) {
+    alert("Nope doesnt work")
+  }
+})
+ 
+
+
 
 const equalBtn = document.getElementById("equalBtn");
 

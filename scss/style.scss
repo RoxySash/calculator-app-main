@@ -14,9 +14,32 @@ $red-800-key-shadow: hsl(6, 70%, 34%);
 $gray-200-keybg: hsl(0, 0%, 90%);
 $gray-orange-400-keyshadow: hsl(28, 16%, 65%);
 
-
 $navy-750: hsl(221, 14%, 31%);
 $white: hsl(0, 100%, 100%);
+
+/* theme 2 */
+
+/* Backgrounds */
+
+$gray-200-mainbg: hsl(0, 0%, 90%);
+$gray-300-togglebgkeypadbg: hsl(0, 5%, 81%);
+$gray-100-screenbg: hsl(0, 0%, 93%);
+
+/* Keys */
+
+$bue-500-keybg: hsl(185, 42%, 37%);
+$blue-600-keyshadow: hsl(185, 58%, 25%);
+
+$orange-700-keybgtoggle: hsl(25, 98%, 40%);
+$orange-800-key-shadow: hsl(25, 99%, 27%);
+
+$grey-200-keybg: hsl(0, 0%, 90%);
+$grey-orange-450-keyshadow: hsl(35, 11%, 61%);
+
+/* Text */
+
+$gray-900: hsl(60, 10%, 19%);
+$white-text: hsl(0, 100%, 100%);
 
 @mixin flexrow {
   display: flex;
@@ -24,16 +47,23 @@ $white: hsl(0, 100%, 100%);
   justify-content: space-between;
   align-items: center;
 }
+
+@mixin flexcol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
 body {
-    font-size: $font-size;
-    background-color: $navy-850-mainbg;
-    font-family: $font-main;
+  font-size: $font-size;
+  background-color: $navy-850-mainbg;
+  font-family: $font-main;
+  @include flexcol;
 }
 
 .container {
-   
-    width: 100%;
-    max-width: 30rem;
+  width: 100%;
+  max-width: 25rem;
 }
 /* Chrome, Safari, Edge, Opera */
 input::-webkit-outer-spin-button,
@@ -42,12 +72,9 @@ input::-webkit-inner-spin-button {
   margin: 0;
 }
 
-
-
 /* slider css */
 .slidecontainer {
   width: 60px;
-  
 }
 
 .sliderlabel {
@@ -64,24 +91,22 @@ input::-webkit-inner-spin-button {
   }
 }
 .top-section {
+  width: 100%;
 
-width: 100%;
-
-.slidersection {
-@include flexrow;
-}
-
+  .slidersection {
+    @include flexrow;
+  }
 }
 .slider {
--webkit-appearance: none;
+  -webkit-appearance: none;
   width: 100%;
   height: 18px;
   border-radius: 8px;
   background: $navy-900-togglekeypadbg;
   outline: none;
   opacity: 0.7;
-  -webkit-transition: .2s;
-  transition: opacity .2s;
+  -webkit-transition: 0.2s;
+  transition: opacity 0.2s;
 }
 
 .slider:hover {
@@ -105,31 +130,28 @@ width: 100%;
   background: $red-600-keybgtoggle;
   cursor: pointer;
 }
-.rowNo{
-display: flex;
-flex-direction: row;
-justify-content: space-around;
-align-items: center;
-width: 60px;
-padding-bottom: 0;
-margin-bottom: 0;
-font-size: 10px;
-color: $white;
-text-align: right;
-
+.rowNo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 60px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  font-size: 10px;
+  color: $white;
+  text-align: right;
 }
 .slidersection {
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-align-items: center;
-padding: 0;
-margin: 0;
-
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin: 0;
 }
 
 .one {
- 
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
@@ -139,50 +161,48 @@ margin: 0;
 /* slider css */
 
 .input-cal {
-    height: 4rem;
-    width: 100%;
-    background-color: $navy-950-screenbg;
-    color: $white;
-    border-radius: 5px;
-    border: none;
-    font-size: 2.5rem;
-    outline: none;
-    margin-bottom: 1rem;
-    text-align: right;
+  height: 4rem;
+  width: 100%;
+  background-color: $navy-950-screenbg;
+  color: $white;
+  border-radius: 5px;
+  border: none;
+  font-size: 2.5rem;
+  outline: none;
+  margin-bottom: 1rem;
+  text-align: right;
 }
 
 .btns {
-    width: 6.5rem;
-    height: 4rem;
-    background-color: $white;
-    color: $navy-900-togglekeypadbg;
-    border-bottom: 4px solid $gray-orange-400-keyshadow;
-    
+  width: 5rem;
+  height: 4rem;
+  background-color: $white;
+  color: $navy-750;
+  border-bottom: 4px solid $gray-orange-400-keyshadow;
 }
 button {
-    border: none;
-    border-radius: 5px;
-font-size: 2rem;
-font-weight: 600;
-cursor: pointer;
-
+  border: none;
+  border-radius: 5px;
+  font-size: 2rem;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .delete {
-        background-color: $navy-700-keybg;
-        color: $white;
-        border-bottom: 4px solid $navy-800-keyshadow;
-    }
+  background-color: $navy-700-keybg;
+  color: $white;
+  border-bottom: 4px solid $navy-800-keyshadow;
+}
 
 .calc-pads {
-    background-color: $navy-900-togglekeypadbg;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1.5rem;
-    padding: 1rem;
-    border-radius: 5px;
+  background-color: $navy-900-togglekeypadbg;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  border-radius: 5px;
 }
 
 .calc-text {
@@ -191,12 +211,11 @@ cursor: pointer;
 
 .reset {
   height: 4rem;
-  width: 13rem;
-
+  width: 10.5rem;
 }
 .equal {
   height: 4rem;
-  width: 13.9rem;
+  width: 10.5rem;
   background-color: $red-600-keybgtoggle;
   border-bottom: 4px solid $red-800-key-shadow;
   color: $white;

@@ -1,12 +1,20 @@
+/* theme 2 */
+/* Backgrounds */
+/* Keys */
+/* Text */
 body {
   font-size: 2rem;
   background-color: hsl(222, 26%, 31%);
   font-family: "League Spartan", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .container {
   width: 100%;
-  max-width: 30rem;
+  max-width: 25rem;
 }
 
 /* Chrome, Safari, Edge, Opera */
@@ -123,10 +131,10 @@ input::-webkit-inner-spin-button {
 }
 
 .btns {
-  width: 6.5rem;
+  width: 5rem;
   height: 4rem;
   background-color: hsl(0, 100%, 100%);
-  color: hsl(223, 31%, 20%);
+  color: hsl(221, 14%, 31%);
   border-bottom: 4px solid hsl(28, 16%, 65%);
 }
 
@@ -161,12 +169,12 @@ button {
 
 .reset {
   height: 4rem;
-  width: 13rem;
+  width: 10.5rem;
 }
 
 .equal {
   height: 4rem;
-  width: 13.9rem;
+  width: 10.5rem;
   background-color: hsl(6, 63%, 50%);
   border-bottom: 4px solid hsl(6, 70%, 34%);
   color: hsl(0, 100%, 100%);
