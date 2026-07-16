@@ -2,6 +2,15 @@
 /* Backgrounds */
 /* Keys */
 /* Text */
+/* theme 3 */
+.themetwobg {
+  background-color: hsl(0, 0%, 90%);
+}
+
+.themethreebg {
+  background-color: hsl(268, 75%, 9%);
+}
+
 body {
   font-size: 2rem;
   background-color: hsl(222, 26%, 31%);

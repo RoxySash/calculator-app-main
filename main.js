@@ -2,14 +2,22 @@
 
 const slider = document.getElementById("myRange");
  const myBody = document.querySelector("body");
+ const calBtns = document.querySelectorAll(".btns");
+
 slider.addEventListener("change", () => {
   let value = slider.value;
 
   if(value == 2) {
-alert("Theme 2 will not load because I didn't add it")
+
+
+  myBody.classList.toggle("themetwobg");
+    calBtns.classList.toggle("")
 
   } else if(value == 3) {
-    alert("Nope doesnt work")
+     myBody.classList.toggle("themethreebg");
+  } else {
+    
+   
   }
 })
  

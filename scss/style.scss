@@ -41,6 +41,19 @@ $grey-orange-450-keyshadow: hsl(35, 11%, 61%);
 $gray-900: hsl(60, 10%, 19%);
 $white-text: hsl(0, 100%, 100%);
 
+/* theme 3 */
+
+$purple-950-mainbg: hsl(268, 75%, 9%);
+
+.themetwobg {
+  background-color: $gray-200-mainbg;
+
+}
+
+.themethreebg {
+  background-color: $purple-950-mainbg;
+}
+
 @mixin flexrow {
   display: flex;
   flex-direction: row;
