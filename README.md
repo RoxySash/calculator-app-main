@@ -53,7 +53,7 @@ If you want more help with writing markdown, we'd recommend checking out [The Ma
 
 ### Continued development
 
-Attempting bonus questions will be my next challenge
+Attempting bonus questions will be my next challenge i feel like I shouldnt have used scss for this project plain css probabbly would have worked better with JS.
 
 
 ### Useful resources
